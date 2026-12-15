@@ -80,7 +80,7 @@ export const PROJECTS: readonly Project[] = [
     isDraft: false,
     isFeatured: true,
     techStack: ["TanStack Start", "Bun", "Cloudflare", "Drizzle", "Better Auth", "Polar", "Vitest", "Playwright"],
-    title: "SaaSyLand.com",
+    title: "SaaSy Land",
     url: SAASY_LAND_URL,
     year: "2023",
   },

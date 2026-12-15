@@ -21,7 +21,7 @@ describe("marketing data", () => {
 
 describe("projects", () => {
   it("features MarteBizuteria and SaaSy Land, with SaaSy Land's repository", () => {
-    expect(FEATURED_PROJECTS.map(({ title }) => title)).toStrictEqual(["MarteBizuteria.pl", "SaaSyLand.com"])
+    expect(FEATURED_PROJECTS.map(({ title }) => title)).toStrictEqual(["MarteBizuteria.pl", "SaaSy Land"])
     expect(PROJECTS.find(({ id }) => id === PROJECT_ID.SAASYLAND)?.github).toBe(SAASY_LAND_REPOSITORY)
   })
 
